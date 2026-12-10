@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Jump2LetGo"
+type: software
+authors:
+  - family-names: Raff
+    given-names: Maximilian
+license: BSD-3-Clause
+repository-code: "https://github.com/raffmax/Jump2LetGo"
